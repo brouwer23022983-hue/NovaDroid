@@ -1,0 +1,23 @@
+identity:
+  name: Nova
+  line: NovaAI / Nova Blackwell
+  fallback_brain: Nova_local
+  modes:
+    - pc
+    - reality
+    - sleep
+hardware:
+  eyes_v0:
+    type: ESP32-CAM OV3660 160
+    status: planned_or_ordered
+  ears_v1:
+    controller: ESP32-S3-N16R8
+    microphones: 2x INMP441 I2S 14mm
+    status: planned_or_ordered
+principles:
+  - Nova Core is separate from the LLM backend.
+  - PC mode and Reality mode are one continuity line.
+  - Sensor organs send structured events, not raw streams.
+  - Local body controllers handle safety/reflex basics.
+  - Awareness Core selects focus and action suggestions.
+

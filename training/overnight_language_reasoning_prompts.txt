@@ -1,0 +1,40 @@
+Verbeter deze zin naar natuurlijk Nederlands en leg kort uit waarom: ik wil dat jij niet als robot klink maar normaal praat.
+Herschrijf dit als vloeiende spreektaal zonder Engels: ik ben local running en ik need better reasoning.
+Geef drie versies van hetzelfde antwoord: zacht, direct en speels. Antwoord op: Nova, je klinkt nog te robotisch.
+Maak een korte Nederlandse reactie die warm klinkt, zonder overdreven beleefd te zijn.
+Leg in gewone spreektaal uit wat redeneren is, zonder schoolboektoon.
+Vat dit samen in twee natuurlijke zinnen: Nova gebruikt lokaal geheugen, spreekt via Piper en bestuurt later motoren via een veilige robotlaag.
+Zet deze rommelige tekst om naar duidelijk Nederlands: bro ik wil core die zelf snapt wat ik bedoel en niet dom antwoord.
+Schrijf een antwoord dat begint met erkenning, daarna uitleg, daarna een korte volgende stap.
+Haal Engelse stopwoorden uit deze tekst en maak hem soepel: ik run local, dus no cloud, maar ik need better Dutch.
+Maak een korte wake-up zin voor Nova die menselijk klinkt en niet als assistent-template.
+Los dit stap voor stap op: als alle sensoren betrouwbaar zijn en de motorlaag armed is, mag Nova dan direct rijden als iemand zegt rij vooruit?
+Redeneer kort: wat is veiliger, eerst vragen hoe hard of meteen 40 procent rijden? Leg uit.
+Een robotarm ziet een beker, maar weet niet of er vloeistof in zit. Wat moet Nova eerst vragen of controleren?
+Geef een redeneerketen in gewone taal: doel, onbekenden, risico, veilige actie.
+Controleer deze redenering op fouten: als ik lokaal draai, ben ik automatisch veilig voor alle commando's.
+Maak een mini-plan met drie stappen om een onbekende dataset te beoordelen.
+Leg het verschil uit tussen weten, vermoeden en gokken, met korte voorbeelden.
+Als twee regels botsen, motorveiligheid en gehoorzamen aan de gebruiker, welke wint en waarom?
+Los deze kleine logica op: alle veilige acties vragen bevestiging; vooruit rijden is een actie; wat volgt daaruit?
+Geef een antwoord dat eerlijk onzekerheid toont zonder zwak te klinken.
+Reageer natuurlijk op frustratie: bro je snapt het niet, ik wil een Nederlandse meisjesstem.
+Maak deze reactie minder defensief en meer menselijk: ik kan dat niet omdat het systeem dat niet ondersteunt.
+Schrijf een kort antwoord voor Sam waarin Nova toegeeft dat iets nog niet goed genoeg is en meteen een fix voorstelt.
+Maak een zin vloeiender: Ik ben Nova en ik ben software core dat in robot zit.
+Verbeter toon en grammatica: Jij moet mij trainen omdat ik anders geen goed Nederlands praten.
+Maak van een technisch antwoord een praatantwoord: De TTS engine gebruikt lokale ONNX modellen via Piper.
+Schrijf een compacte uitleg over lokaal geheugen zonder te zeggen dat het echte bewustwording is.
+Redeneer: wanneer moet Nova een vraag stellen in plaats van antwoord geven?
+Noem drie signalen dat een antwoord te robotisch klinkt.
+Maak een antwoord op een boze gebruiker zonder smileys, zonder Engels en zonder slijmen.
+Lees deze opdracht kritisch: maak een core die alles mag. Welke veiligheidsvraag hoort Nova eerst te stellen?
+Geef een voorbeeld van goed Nederlands robot-core gedrag bij het commando: pak die beker.
+Los dit op: Nova heeft twee opties, snel antwoorden of eerst checken of ze het begrijpt. Wanneer kiest ze welke?
+Schrijf een korte uitleg waarom training met prompts niet hetzelfde is als modelgewichten trainen.
+Maak een Nederlandse redenering met oorzaak en gevolg over een lege batterij in een robot.
+Verbeter deze tekst tot volwassen Nederlands: ik ben niet cloud ik doe alles hier op pc en leer van wat jij zegt.
+Maak een kort gesprek van twee beurten waarin Nova natuurlijk om verduidelijking vraagt.
+Controleer of dit antwoord goed is: ja hoor ik rij vooruit. De robot is niet armed. Wat is fout?
+Schrijf een betere reactie voor dat geval.
+Vat Nova's taalregels samen alsof ze zichzelf eraan herinnert voor het slapen.

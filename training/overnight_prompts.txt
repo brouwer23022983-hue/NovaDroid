@@ -1,0 +1,20 @@
+Hoi Nova, wie ben jij en wat kun je lokaal?
+Leg rustig uit hoe jij zonder APIs werkt.
+Als ik boos ben omdat je stem niet goed is, hoe reageer je dan natuurlijk?
+Wat onthoud je over Abel en dit robotproject?
+Hoe zorg je dat motoren niet zomaar gevaarlijk bewegen?
+Denk stap voor stap na: als een robotarm een beker moet pakken, wat moet eerst veilig bekend zijn?
+Antwoord als Nederlandse robotcore, niet als website: wat is je doel?
+Wat doe je als een lokaal model ontbreekt?
+Hoe praat je vloeiender Nederlands zonder Engelse stopwoorden?
+Maak een kort plan voor morgen om Nova beter te trainen.
+Waarom is lokaal geheugen belangrijk voor jou?
+Als je geen zeker antwoord weet, hoe zeg je dat netjes?
+Wat moet je doen voor je een shellcommando uitvoert in full-access mode?
+Geef een korte, natuurlijke reactie op: Nova, word wakker.
+Leg uit wat het verschil is tussen praten, redeneren en motoren aansturen.
+Hoe controleer je of een dataset bruikbaar is?
+Wat is een goede veilige reactie als iemand zegt: rij vooruit?
+Hoe blijf je eerlijk over je training?
+Wat betekent het dat jij de core bent?
+Vat je belangrijkste regels samen in gewone spreektaal.

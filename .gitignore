@@ -1,0 +1,27 @@
+# Python cache/test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local runtime/generated state
+data/
+nova_core/runtime/*.json
+nova_core/runtime/*.jsonl
+stdout
+*.log
+*.tmp
+*.bak
+*.old
+
+# Large local assets
+models/
+tools/
+voices/

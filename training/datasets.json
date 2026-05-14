@@ -1,0 +1,191 @@
+{
+  "schema": "nova-training-datasets-v1",
+  "base_runtime_model": {
+    "name": "GEITje-7B-ultra-sft GGUF",
+    "runtime_repo": "mradermacher/GEITje-7B-ultra-sft-GGUF",
+    "training_repo": "BramVanroy/GEITje-7B-ultra-sft",
+    "notes": "Dutch chat model, non-commercial license. Good local bootstrap while Nova learns her own adapters."
+  },
+  "datasets": [
+    {
+      "name": "nova_seed",
+      "kind": "sft",
+      "phase": "phase_1_identity",
+      "local_file": "training/nova_seed.jsonl",
+      "license": "project-local",
+      "tags": ["identity", "robot-safety", "dutch-style"],
+      "notes": "Handwritten Nova behavior, robot safety, speak-only style and Dutch persona."
+    },
+    {
+      "name": "alpaca_cleaned_dutch",
+      "kind": "sft",
+      "phase": "phase_1_identity",
+      "repo": "BramVanroy/alpaca-cleaned-dutch",
+      "split": "train_sft",
+      "license": "cc-by-nc-4.0",
+      "tags": ["instruction", "dutch", "non-commercial"],
+      "notes": "Dutch instruction following, 51k rows total, machine-translated."
+    },
+    {
+      "name": "cultrix_dolly15k_dutch_instruction",
+      "kind": "sft",
+      "phase": "phase_1_identity",
+      "repo": "CultriX/dolly15k-dutch-instruction",
+      "split": "train",
+      "license": "mit",
+      "tags": ["instruction", "dutch", "permissive"],
+      "notes": "Small MIT-licensed Dutch Dolly-style instruction set. Good low-risk seed data."
+    },
+    {
+      "name": "no_robots_dutch",
+      "kind": "sft",
+      "phase": "phase_2_conversation",
+      "repo": "BramVanroy/no_robots_dutch",
+      "split": "train_sft",
+      "license": "cc-by-nc-4.0",
+      "tags": ["conversation", "dutch", "non-commercial"],
+      "notes": "Higher-quality Dutch assistant conversations."
+    },
+    {
+      "name": "ultrachat_200k_dutch",
+      "kind": "sft",
+      "phase": "phase_2_conversation",
+      "repo": "BramVanroy/ultrachat_200k_dutch",
+      "split": "train_sft",
+      "license": "cc-by-nc-4.0",
+      "tags": ["conversation", "multi-turn", "dutch", "non-commercial"],
+      "notes": "Large Dutch multi-turn chat set, about 214k rows."
+    },
+    {
+      "name": "aacudad_86k_dutch_conversational",
+      "kind": "sft",
+      "phase": "phase_2_conversation",
+      "repo": "aacudad/86k_DUTCH_conversational",
+      "split": "train",
+      "license": "apache-2.0",
+      "tags": ["conversation", "dutch", "permissive", "synthetic"],
+      "notes": "86k Dutch conversational examples generated with Gemini/OpenAI APIs. Useful for chat flow; filter for Nova tone."
+    },
+    {
+      "name": "openhermes_2_5_dutch_97k",
+      "kind": "sft",
+      "phase": "phase_2_conversation",
+      "repo": "yhavinga/Openhermes-2.5-dutch-97k",
+      "split": "train",
+      "license": "unknown",
+      "tags": ["instruction", "chat", "reasoning", "dutch", "synthetic"],
+      "notes": "97k Dutch translated OpenHermes 2.5 examples with messages/conversations. Good for broad chat/reasoning after license review."
+    },
+    {
+      "name": "gsm8k",
+      "kind": "sft",
+      "phase": "phase_3_reasoning",
+      "repo": "openai/gsm8k",
+      "config": "main",
+      "split": "train",
+      "license": "mit",
+      "enabled": false,
+      "tags": ["reasoning", "math", "english", "disabled-for-now"],
+      "notes": "English math reasoning. Use lightly to teach stepwise problem solving, then answer style in Dutch."
+    },
+    {
+      "name": "belebele_dutch",
+      "kind": "sft",
+      "phase": "phase_3_reasoning",
+      "repo": "BramVanroy/belebele_dutch",
+      "config": "sft",
+      "split": "train_sft",
+      "license": "cc-by-nc-4.0",
+      "tags": ["reading-comprehension", "reasoning", "dutch", "non-commercial"],
+      "notes": "Dutch reading-comprehension/reasoning format."
+    },
+    {
+      "name": "agentwaller_dutch_oasst1_qa",
+      "kind": "sft",
+      "phase": "phase_3_reasoning",
+      "repo": "AgentWaller/dutch-oasst1-qa-format",
+      "split": "train",
+      "license": "apache-2.0",
+      "tags": ["qa", "reasoning", "dutch", "permissive"],
+      "notes": "Dutch OASST1 converted to input/output QA format. Good for general answering and reasoning style."
+    },
+    {
+      "name": "rijksoverheid_dutch_qa",
+      "kind": "sft",
+      "phase": "phase_3_reasoning",
+      "repo": "Nelis5174473/Dutch-QA-Pairs-Rijksoverheid",
+      "split": "train",
+      "license": "apache-2.0",
+      "tags": ["qa", "dutch", "government", "permissive"],
+      "notes": "Dutch FAQ pairs from Rijksoverheid. Useful for factual Dutch QA style; domain is government/public information."
+    },
+    {
+      "name": "ultra_feedback_dutch_cleaned_dpo",
+      "kind": "dpo",
+      "phase": "phase_4_preference",
+      "repo": "BramVanroy/ultra_feedback_dutch_cleaned",
+      "config": "dpo_hq",
+      "split": "train_prefs",
+      "license": "cc-by-nc-4.0",
+      "tags": ["preference", "dpo", "dutch", "non-commercial"],
+      "notes": "Dutch preference pairs for DPO alignment."
+    },
+    {
+      "name": "gpt_nl_public_corpus_sample",
+      "kind": "pretrain",
+      "phase": "phase_5_optional_pretraining",
+      "repo": "GPT-NL/GPT-NL_Public_Corpus",
+      "split": "train",
+      "license": "cc-by with per-row source license metadata",
+      "streaming": true,
+      "tags": ["pretraining", "dutch", "large", "streaming"],
+      "notes": "Huge permissive Dutch-first corpus. Stream/sample only unless you have serious storage and compute."
+    },
+    {
+      "name": "wikipedia_dutch",
+      "kind": "pretrain",
+      "phase": "phase_5_optional_pretraining",
+      "repo": "wikimedia/wikipedia",
+      "config": "20231101.nl",
+      "split": "train",
+      "license": "cc-by-sa-3.0 gfdl",
+      "streaming": true,
+      "tags": ["pretraining", "knowledge", "dutch", "streaming"],
+      "notes": "Dutch Wikipedia snapshot. Good for clean Dutch encyclopedic language; attribution/share-alike obligations matter."
+    },
+    {
+      "name": "fineweb2_dutch",
+      "kind": "pretrain",
+      "phase": "phase_5_optional_pretraining",
+      "repo": "HuggingFaceFW/fineweb-2",
+      "config": "nld_Latn",
+      "split": "train",
+      "license": "odc-by",
+      "streaming": true,
+      "tags": ["pretraining", "web", "dutch", "large", "streaming"],
+      "notes": "Large Dutch web-text sample from FineWeb-2. Use streamed, filtered samples only."
+    },
+    {
+      "name": "oscar_2301_dutch_gated",
+      "kind": "pretrain",
+      "phase": "phase_5_optional_pretraining",
+      "repo": "oscar-corpus/OSCAR-2301",
+      "license": "cc0-1.0",
+      "enabled": false,
+      "requires_auth": true,
+      "tags": ["pretraining", "web", "dutch", "gated", "disabled"],
+      "notes": "Huge multilingual web corpus. Gated on Hugging Face, so disabled until authenticated and storage plan is ready."
+    },
+    {
+      "name": "culturax_dutch_gated",
+      "kind": "pretrain",
+      "phase": "phase_5_optional_pretraining",
+      "repo": "uonlp/CulturaX",
+      "license": "unknown",
+      "enabled": false,
+      "requires_auth": true,
+      "tags": ["pretraining", "web", "dutch", "gated", "disabled"],
+      "notes": "Large multilingual corpus. Gated on Hugging Face, so disabled until authenticated and reviewed."
+    }
+  ]
+}
